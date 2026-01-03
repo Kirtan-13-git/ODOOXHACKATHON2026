@@ -49,14 +49,3 @@ Dayflow HRMS is a web-based human resource management system designed to digitiz
 | **Admin/HR** | Manages employees, approves leave & attendance, views and updates payroll   |
 | **Employee** | Views personal profile, attendance, applies for leave, views salary details |
 
-## 🚀 Getting Started
-
-### Prerequisites
-- Node.js (if applicable)
-- Database (e.g., PostgreSQL, MySQL)
-- Package manager (npm/yarn)
-
-### Installation
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/dayflow-hrms.git
